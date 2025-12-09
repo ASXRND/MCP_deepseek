@@ -1,0 +1,14 @@
+[Unit]
+Description=Podnimaet FastAPI
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/path/to/project
+Environment=DATABASE_URL=postgresql://asx:asxAdmin1@192.168.0.134:5432/mydb
+ExecStart=/path/to/.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 4
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

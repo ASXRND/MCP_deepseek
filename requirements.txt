@@ -1,0 +1,4 @@
+# Minimal runtime requirements for this repository (remote DB/API usage)
+httpx>=0.28.0
+mcp>=1.0.0
+python-dotenv>=1.0.0

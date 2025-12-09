@@ -1,0 +1,10 @@
+fastapi>=0.95.0
+uvicorn[standard]>=0.18.0
+databases[postgresql]>=0.6.0
+SQLAlchemy>=1.4.0
+psycopg2-binary>=2.9.0
+pydantic>=1.10.0
+
+# Optional for production reverse proxy / process manager
+gunicorn>=20.1.0
+alembic>=1.10.0
